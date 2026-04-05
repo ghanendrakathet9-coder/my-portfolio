@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Courier New;
+    background-color: black;
+    color:#ccccf4;
+}
+nav {
+    position: fixed;
+    top: 0;
+    right:0;
+    padding: 24px 48px;
+    display: flex;
+    gap:32px;
+    background-color:black;
+}
+
+nav a{
+    color: #686893;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #8080e5;
+}
+
+header {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0px 120px;
+}
+
+.header-tag{
+    font-size: 12px;
+    color: #5447c8;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+.header-name {
+    font-size: 80px;
+    color: #8282b0;
+    margin-bottom: 16px;
+    font-weight: 800;
+}
+
+#about {
+    padding: 96px 120px;
+    background-color: #13131a;
+
+}
+
+.section-label {
+    font-size: 11px;
+    color: #7c6dfa;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+.section-title {
+    font-size: 48px;
+    margin-bottom: 24px;
+    font-weight: 800;
+}
+.about-text p{
+    color:#7a7a9a;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+#projects {
+    padding: 96px 120px;
+    background-color: #0a0a0f;
+
+}
+
+.projects-grid {
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.project-card {
+    background-color: #1a1a24;
+    border: 1px solid  rgba(117, 102, 248, 0.2);
+    padding: 32px;
+    border-radius: 16px;
+}
+
+.project-card:hover {
+    border-color: #8484b3;
+    transform: translateY(-6px);
+    transition: border-color 0.3s, transform 0.3s;
+
+}
+
+.project-card h3 {
+    font-size: 22px;
+    font-weight:700;
+    margin-bottom: 16px;
+
+}
+.project-card p {
+    color: #7a7a9a;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+footer {
+    padding: 64px 120px;
+    font-weight: 800;
+    margin-bottom: 24px;
+
+}
+footer h2 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 24px;
+    
+}
+
+footer p {
+    color: #7a7a9a;
+    font-size: 15px;
+    margin-bottom: 12px;
+
+}
+footer a img {
+    width: 24px;
+    height: 24px;
+}
+
+footer a {
+    color: #7c6dfa;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+}
+
+footer a:hover {
+    color: #fa6d9a;
+}
+
+/* Chess Game */
+.cell {    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden
+}
+.light { background-color: rgb(152, 152, 148);}
+.dark { background-color: rgb(50, 49, 49);}
+
+#chess-board-portfolio {
+    width: 100%;
+    aspect-ratio: 1;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr); /* 1 fraction*/
+    grid-template-rows: repeat(8, 1fr);
+    border: 15px solid black;
+}
+img{
+    width: 50%;
+    height: 80%;
+    object-fit: contain;
+
+}
+.invert-color {
+    filter: invert(100%);
+}
+
+/* Sorting Visualizer */
+
+#vis-portfolio {
+    height: 300px;
+    display: flex;
+    align-items: flex-end;
+    margin-top: 16px;
+    background-color: black;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.bar {
+    width: 7px;
+    height: 100%;
+    background: linear-gradient(to top, #7c6dfa, #fa6d9a);
+    /* background-color: #7c6dfa;*/
+    margin: 0px 1px;
+    border-radius: 4px 4px 0 0;
+    transition: height 0.05s;
+}
+.sort-controls {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+}
+
+.sort-btn {
+    background: #7c6dfa;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-family: 'Courier New';
+    font-size: 13px;
+    cursor: pointer;
+}
+.sort-btn:hover {
+    opacity: 0.8;
+}
+
+.sort-label {
+    font-size: 13px;
+    color: #7a7a9a;
+}
+
+input[type="range"] {
+    accent-color: #7c6dfa;
+    width: 120px;
+}
+
+#bike {
+    font-size: 30px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: left 0.2s linear, bottom 0.2s linear;
+    display: none;
+    transform: scaleX(-1);
+}
+/* Brick wall */
+
+#brick-wall-portfolio {
+    width: 425px;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.cell1{
+    height: 40px;
+    width: 50px; 
+    border: 1.5px solid grey;
+    box-sizing: border-box;
+    border-radius: 0.5px;
+
+}
+.light1{
+    background-color: rgb(234,64,13);
+}
+.dark1{
+    background-color: rgb(173,44,5);
+}
+.half-width{
+    width : 25px;
+}
+/* Qr positioning */
+.qr-placeholder {
+    background-color: #0a0a0f;
+    border-radius: 10px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    padding: 48px 32px;
+    text-align: center;
+    border: 1px dashed rgba(124, 109, 250, 0.3);
+}
+
+.qr-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.qr-text {
+    color: #7a7a9a;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Cat and Dog - Animal Grid */
+#animal-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.animal-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.animal-label {
+    color: #7a7a9a;
+    font-size: 13px;
+    margin-top: 8px;
+}
